@@ -138,6 +138,13 @@ These captures show aggregate results from the independently developed Streamlit
 ![Geographical analysis with ranked states colored by region](docs/screenshots/streamlit-geographical-analysis.png)
 ![Aggregate discount and promo comparisons](docs/screenshots/streamlit-promotions-analysis.png)
 
+### Power BI Desktop
+
+These aggregate screenshots show the tutorial-derived Power BI report. The filtered view selects Accessories and Free Shipping.
+
+![Power BI overview with customer, purchase and rating KPIs](docs/screenshots/power-bi-overview.png)
+![Power BI overview filtered to Accessories and Free Shipping](docs/screenshots/power-bi-filtered-overview.png)
+
 ## Repository structure
 
 | Path | Purpose |
@@ -146,5 +153,5 @@ These captures show aggregate results from the independently developed Streamlit
 | `CSB analysis.ipynb` | Exploratory analysis, preprocessing, and notebook charts |
 | `customer_shopping_behavior.sql`, `reconcile_mysql.py` | MySQL setup, analysis, and reconciliation |
 | `requirements.txt`, `.env.example`, `.streamlit/config.toml` | Dependencies, database configuration reference, and dashboard theme |
-| `docs/screenshots/` | Reviewed aggregate Streamlit screenshots |
+| `docs/screenshots/` | Reviewed aggregate Streamlit and Power BI screenshots |
 | `LICENSE` | Upstream MIT notice for tutorial-derived material |
