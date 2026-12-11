@@ -146,8 +146,9 @@ These captures show aggregate results from the independently developed Streamlit
 
 These aggregate screenshots show the tutorial-derived Power BI report. The filtered view selects Accessories and Free Shipping.
 
-![Power BI overview with customer, purchase and rating KPIs](docs/screenshots/power-bi-overview.png)
-![Power BI overview filtered to Accessories and Free Shipping](docs/screenshots/power-bi-filtered-overview.png)
+![Power BI overview with customer, purchase and rating KPIs](screenshots/power-bi-overview.png)
+
+![Power BI overview filtered to Accessories and Free Shipping](screenshots/power-bi-filtered-overview.png)
 
 ## Repository structure
 
