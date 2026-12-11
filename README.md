@@ -169,8 +169,7 @@ E --> F
 
 For complete technical documentation, methodology, SQL workflow, dashboard implementation, data preparation process, metric definitions, Power BI verification, and repository architecture:
 
-📄 **docs/PROJECT_REFERENCE.md**
-
+📄 [View Full Project Documentation](docs/PROJECT_REFERENCE.md)
 ---
 
 ## References
