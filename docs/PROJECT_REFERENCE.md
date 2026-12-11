@@ -15,7 +15,7 @@ Retail analysts need to compare which products, customer groups, and locations a
 
 The source CSV feeds the notebook and Streamlit through shared feature definitions. The reconciliation script loads missing source records into MySQL, where the SQL script calculates business summaries. The historical Power BI report is a separate tutorial-derived artifact.
 
-![Streamlit overview with four baseline KPIs and aggregate revenue charts](docs/screenshots/streamlit-overview.png)
+![Streamlit overview with four baseline KPIs and aggregate revenue charts](screenshots/streamlit-overview.png)
 
 ## Run locally
 
@@ -132,11 +132,15 @@ The local CSV is byte-identical to the tutorial copy. It matches [Sourav Banerje
 
 These captures show aggregate results from the independently developed Streamlit report using the synthetic tutorial data described above.
 
-![Filtered Streamlit overview](docs/screenshots/streamlit-filtered-overview.png)
-![Customer analysis by age, gender and subscription](docs/screenshots/streamlit-customer-analysis.png)
-![Product rankings by revenue and purchase count](docs/screenshots/streamlit-product-analysis.png)
-![Geographical analysis with ranked states colored by region](docs/screenshots/streamlit-geographical-analysis.png)
-![Aggregate discount and promo comparisons](docs/screenshots/streamlit-promotions-analysis.png)
+![Filtered Streamlit overview](screenshots/streamlit-filtered-overview.png)
+
+![Customer analysis by age, gender and subscription](screenshots/streamlit-customer-analysis.png)
+
+![Product rankings by revenue and purchase count](screenshots/streamlit-product-analysis.png)
+
+![Geographical analysis with ranked states colored by region](screenshots/streamlit-geographical-analysis.png)
+
+![Aggregate discount and promo comparisons](screenshots/streamlit-promotions-analysis.png)
 
 ### Power BI Desktop
 
