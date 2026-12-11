@@ -56,22 +56,6 @@ This project provides a complete retail analytics workflow that transforms raw t
 
 ---
 
-## Project Architecture
-
-```mermaid
-flowchart LR
-A[Shopping Dataset]
---> B[Data Cleaning]
-
-B --> C[SQL Analysis]
-B --> D[Streamlit Dashboard]
-B --> E[Power BI Dashboard]
-
-C --> F[Business Insights]
-D --> F
-E --> F
-```
-
 ## Key Outcomes
 
 - Analysed 3,900 customer purchase records.
@@ -165,8 +149,49 @@ Comparison of promotional and non-promotional purchasing behaviour.
 </details>
 
 ---
+## Project Architecture
 
+```mermaid
+flowchart LR
+A[Shopping Dataset]
+--> B[Data Cleaning]
 
+B --> C[SQL Analysis]
+B --> D[Streamlit Dashboard]
+B --> E[Power BI Dashboard]
+
+C --> F[Business Insights]
+D --> F
+E --> F
+```
+
+## Detailed Documentation
+
+For complete technical documentation, methodology, SQL workflow, dashboard implementation, data preparation process, metric definitions, Power BI verification, and repository architecture:
+
+📄 **docs/PROJECT_REFERENCE.md**
+
+---
+
+## References
+
+- Customer Shopping Trends Dataset (Kaggle)  
+  https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset
+
+- Original SQL, Python and Power BI Tutorial Repository  
+  https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI
+
+- Streamlit Documentation  
+  https://docs.streamlit.io
+
+- MySQL Documentation  
+  https://dev.mysql.com/doc/
+
+- Pandas Documentation  
+  https://pandas.pydata.org/docs/
+
+- Power BI Documentation  
+  https://learn.microsoft.com/power-bi/
 
 
 
