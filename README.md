@@ -175,23 +175,17 @@ For complete technical documentation, methodology, SQL workflow, dashboard imple
 
 ## References
 
-- Customer Shopping Trends Dataset (Kaggle)  
-  https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset
+- Customer Shopping Trends Dataset (Kaggle): https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset
 
-- Original SQL, Python and Power BI Tutorial Repository  
-  https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI
+- Original SQL, Python and Power BI Tutorial Repository: https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI
 
-- Streamlit Documentation  
-  https://docs.streamlit.io
+- Streamlit Documentation: https://docs.streamlit.io
 
-- MySQL Documentation  
-  https://dev.mysql.com/doc/
+- MySQL Documentation: https://dev.mysql.com/doc/
 
-- Pandas Documentation  
-  https://pandas.pydata.org/docs/
+- Pandas Documentation: https://pandas.pydata.org/docs/
 
-- Power BI Documentation  
-  https://learn.microsoft.com/power-bi/
+- Power BI Documentation: https://learn.microsoft.com/power-bi/
 
 
 
