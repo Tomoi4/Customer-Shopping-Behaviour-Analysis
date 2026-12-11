@@ -56,83 +56,6 @@ This project provides a complete retail analytics workflow that transforms raw t
 
 ---
 
-## Skills Demonstrated
-
-- Data Cleaning & Transformation
-- Exploratory Data Analysis (EDA)
-- SQL Analysis
-- Customer Analytics
-- Retail Analytics
-- Business Intelligence
-- Dashboard Development
-- Data Visualisation
-- Streamlit Development
-- Power BI Reporting
-
----
-
-## Key Outcomes
-
-- Analysed 3,900 customer purchase records.
-- Built an interactive analytics dashboard using Streamlit.
-- Evaluated customer behaviour across demographics and purchase history groups.
-- Compared product category performance and revenue contribution.
-- Analysed geographical sales performance across U.S. regions and states.
-- Assessed promotional effectiveness using transaction-level data.
-
----
-
-## Application Screenshots
-
-### Dashboard Overview
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
-### Customer Analysis
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
-### Product Analysis
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
-### Geographical Analysis
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
-### Promotions Analysis
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
----
-
-## Power BI Dashboard
-
-<details>
-<summary><strong>View Power BI Screenshots</strong></summary>
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
-<p align="center">
-  *A potentially unsafe link has been removed*
-</p>
-
-</details>
-
----
-
 ## Project Architecture
 
 ```mermaid
@@ -149,25 +72,101 @@ D --> F
 E --> F
 ```
 
----
+## Key Outcomes
 
-## Detailed Documentation
-
-For complete technical documentation, data preparation methodology, SQL workflow, dashboard logic, Power BI verification, metric definitions, and implementation details:
-
-📄 ***A potentially unsafe link has been removed***
-
----
-
-## Data Sources
-
-- Customer Shopping Trends Dataset (Synthetic Dataset)
-- MySQL
-- Streamlit
-- Power BI
+- Analysed 3,900 customer purchase records.
+- Built an interactive analytics dashboard using Streamlit.
+- Evaluated customer behaviour across demographics and purchase history groups.
+- Compared product category performance and revenue contribution.
+- Analysed geographical sales performance across U.S. regions and states.
+- Assessed promotional effectiveness using transaction-level data.
 
 ---
 
-## Educational Disclaimer
+## Application Screenshots
 
-This project was developed for educational, analytics, and portfolio purposes using synthetic retail transaction data.
+### Dashboard Overview
+
+The main dashboard provides business KPIs, revenue analysis, customer insights, and sales performance monitoring.
+
+<p align="center">
+  <img src="docs/screenshots/streamlit-overview.png" width="1000"/>
+</p>
+
+---
+
+### Filtered Dashboard Analysis
+
+Dynamic filtering allows users to analyse customer segments, product categories, and spending behaviour.
+
+<p align="center">
+  <img src="docs/screenshots/streamlit-filtered-overview.png" width="1000"/>
+</p>
+
+---
+
+### Customer Analysis
+
+Customer demographics, subscription status, purchase history, and spending behaviour analysis.
+
+<p align="center">
+  <img src="docs/screenshots/streamlit-customer-analysis.png" width="1000"/>
+</p>
+
+---
+
+### Product Analysis
+
+Revenue rankings, purchase volumes, customer preferences, and product performance metrics.
+
+<p align="center">
+  <img src="docs/screenshots/streamlit-product-analysis.png" width="1000"/>
+</p>
+
+---
+
+### Geographical Analysis
+
+Regional and state-level performance analysis with revenue comparisons.
+
+<p align="center">
+  <img src="docs/screenshots/streamlit-geographical-analysis.png" width="1000"/>
+</p>
+
+---
+
+### Promotions Analysis
+
+Comparison of promotional and non-promotional purchasing behaviour.
+
+<p align="center">
+  <img src="docs/screenshots/streamlit-promotions-analysis.png" width="1000"/>
+</p>
+
+---
+
+## Power BI Dashboard
+
+<details>
+<summary><strong>View Power BI Screenshots</strong></summary>
+
+### Power BI Overview
+
+<p align="center">
+  <img src="docs/screenshots/power-bi-overview.png" width="1000"/>
+</p>
+
+### Power BI Filtered Overview
+
+<p align="center">
+  <img src="docs/screenshots/power-bi-filtered-overview.png" width="1000"/>
+</p>
+
+</details>
+
+---
+
+
+
+
+
